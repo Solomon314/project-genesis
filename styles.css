@@ -1,0 +1,118 @@
+/* styles.css */
+:root {
+    --bg-primary: #0a0e17;
+    --bg-secondary: #141b2d;
+    --bg-card: #1a2332;
+    --accent-primary: #00d9ff;
+    --accent-secondary: #ff006e;
+    --text-primary: #e8f1f5;
+    --text-secondary: #a8b5c8;
+    --energy-high: #00f5a0;
+    --energy-mid: #ffd60a;
+    --energy-low: #ff006e;
+    --success: #06ffa5;
+}
+
+body {
+    font-family: 'Noto Sans TC', sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.app-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header h1 {
+    font-family: 'Orbitron', sans-serif;
+    text-align: center;
+    color: var(--accent-primary);
+}
+
+.tab-nav {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    background: var(--bg-card);
+    border: 1px solid var(--accent-primary);
+    border-radius: 8px;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    background: var(--accent-primary);
+    color: var(--bg-primary);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.stat-card {
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--accent-primary);
+}
+
+.energy-selector {
+    display: flex;
+    gap: 10px;
+}
+
+.energy-option {
+    padding: 10px;
+    border: 1px solid var(--text-secondary);
+    cursor: pointer;
+}
+
+.energy-option.selected {
+    border-color: var(--accent-primary);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: var(--bg-card);
+    padding: 20px;
+    border-radius: 12px;
+}
