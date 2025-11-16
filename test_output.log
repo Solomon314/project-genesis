@@ -1,0 +1,7 @@
+Verification FAILED: Locator expected to have class 'tab-content active'
+Actual value: tab-content
+Call log:
+  - Expect "to_have_class" with timeout 5000ms
+  - waiting for locator("#energy")
+    9 × locator resolved to <div id="energy" class="tab-content">…</div>
+      - unexpected value "tab-content"
